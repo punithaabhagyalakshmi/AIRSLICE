@@ -1,0 +1,6 @@
+{
+  "name": "AIRSLICE",
+  "description": "A wind-dojo computer vision slicing game powered by MediaPipe dual-hand tracking, HTML5 Canvas, and Web Audio synthesis.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
